@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Gen Pro | Modern QR Code Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="fas fa-qrcode"></i>
+                <h1>QR Gen Pro</h1>
+            </div>
+            <p class="tagline">Generate custom QR codes instantly</p>
+        </header>
+
+        <main class="main-content">
+            <div class="input-section">
+                <div class="input-header">
+                    <i class="fas fa-link"></i>
+                    <h2>Enter Text or URL</h2>
+                </div>
+                <div class="input-wrapper">
+                    <input type="text" id="qr-text" placeholder="https://example.com or any text..." autocomplete="off">
+                    <button class="clear-btn" id="clear-btn" title="Clear input">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="input-info">
+                    <i class="fas fa-info-circle"></i>
+                    <span>QR codes can contain URLs, text, contact info, or Wi-Fi credentials</span>
+                </div>
+            </div>
+
+            <div class="qr-section">
+                <div class="qr-display" id="img-box">
+                    <div class="qr-placeholder">
+                        <i class="fas fa-qrcode"></i>
+                        <p>Your QR code will appear here</p>
+                    </div>
+                    <img src="" id="qr-img" alt="Generated QR Code">
+                </div>
+                
+                <div class="qr-controls">
+                    <button class="btn generate-btn" id="generate-btn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Generate QR Code</span>
+                    </button>
+                    
+                    <div class="additional-options">
+                        <div class="option">
+                            <label for="qr-size">Size:</label>
+                            <select id="qr-size">
+                                <option value="150x150">Small (150x150)</option>
+                                <option value="200x200" selected>Medium (200x200)</option>
+                                <option value="250x250">Large (250x250)</option>
+                            </select>
+                        </div>
+                        
+                        <button class="download-btn" id="download-btn" disabled>
+                            <i class="fas fa-download"></i>
+                            Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features-section">
+                <h3><i class="fas fa-star"></i> Quick Examples</h3>
+                <div class="quick-links">
+                    <button class="quick-link" data-url="https://github.com">GitHub</button>
+                    <button class="quick-link" data-url="https://openai.com">OpenAI</button>
+                    <button class="quick-link" data-url="https://wikipedia.org">Wikipedia</button>
+                    <button class="quick-link" data-text="Hello World!">Hello World</button>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="app-footer">
+            <p>QR codes generated using <a href="https://goqr.me/api/" target="_blank">QR Code API</a></p>
+            <p class="copyright">© 2026 QR Gen Pro | Made with Nayan Joshi <i class="fas fa-heart"></i></p>
+        </footer>
+    </div>
+
+    <div class="notification" id="notification">
+        <p>QR code generated successfully!</p>
+    </div>
+
+    <canvas id="qr-canvas" style="display:none;"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>

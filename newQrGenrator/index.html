@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern QR Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-blur"></div>
+
+  <div class="card">
+    <h1 class="title">QR Code Generator</h1>
+    <p class="subtitle">Paste any Text / URL and generate instantly 🚀</p>
+
+    <div class="input-wrap">
+      <input type="text" id="qr-text" placeholder="Enter text or paste URL..." />
+      <button class="clear-btn" id="clearBtn" title="Clear">✕</button>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" id="genBtn">
+        <span class="btn-text">Generate</span>
+        <span class="loader"></span>
+      </button>
+
+      <button class="btn ghost" id="copyBtn" disabled>Copy</button>
+      <button class="btn ghost" id="downloadBtn" disabled>Download</button>
+    </div>
+
+    <div class="qr-area" id="qrArea">
+      <div class="qr-box" id="img-box">
+        <img src="" id="qr-img" alt="QR Code" />
+      </div>
+      <p class="hint" id="hintText">Your QR will appear here ✨</p>
+    </div>
+
+    <p class="footer">Made with ❤️ | Nayan Joshi</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
